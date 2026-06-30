@@ -67,3 +67,26 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Compile Product
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+
+# IDE Configuration
+.vscode/
+.idea/
+*.code-workspace
+
+# Test Data / Temporary File
+*.in
+*.out
+test/
+tmp/
+
+# macOS / Windows System File
+.DS_Store
+Thumbs.db
